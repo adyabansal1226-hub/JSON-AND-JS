@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>jason in js</h2>
+    <P>convert a js object into a jason text when sending it from the client to the server</P>
+    <P id="result"></P>
+    <script>
+        var myObjects={name:"bhavesh", age:12,grade:7}
+        var myJSON=JSON.stringify(myObjects)
+        var newobj=JSON.parse(myJSON)
+        document.getElementById("result").innerHTML=newobj.name
+    </script>
+</body>
+</html>
